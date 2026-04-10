@@ -1,0 +1,76 @@
+# Garagem – CRUD de Carros
+
+Projeto desenvolvido como atividade prática utilizando React, Node.js e MySQL.
+
+##  Aluno
+Thomas Manussadjian Steinhausser
+
+##  Tecnologias Utilizadas
+- React
+- React Router DOM
+- Axios
+- Node.js
+- Express
+- MySQL
+
+##  Descrição
+Sistema web para gerenciamento de uma garagem de carros, permitindo:
+
+- Listar carros cadastrados
+- Visualizar detalhes
+- Cadastrar novos carros
+- Editar carros existentes
+- Excluir carros
+
+O sistema utiliza uma API REST desenvolvida em Node.js e um banco de dados MySQL para persistência dos dados.
+
+---
+
+##  Como executar o projeto
+
+###  Banco de Dados
+1. Abra o MySQL Workbench
+2. Execute o arquivo garagem.sql
+
+---
+
+###  Backend
+1. Acesse a pasta backend
+2. Execute os comandos:
+
+npm install  
+node index.js  
+
+O backend será executado em:
+
+http://localhost:3001
+
+---
+
+###  Frontend
+1. Acesse a pasta frontend
+2. Execute os comandos:
+
+npm install  
+npm start  
+
+O frontend será executado em:
+
+http://localhost:3000
+
+---
+
+##  Estrutura do Projeto
+
+pjbl-expCriativa  
+├ backend  
+├ frontend  
+└ garagem.sql  
+
+---
+
+##  Funcionalidades
+- CRUD completo
+- Validação de dados
+- Interface organizada e responsiva
+- Comunicação frontend/backend via API REST
